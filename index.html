@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Father's Day ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', sans-serif;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+    overflow:hidden;
+}
+
+.container{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(10px);
+    padding:50px;
+    border-radius:25px;
+    max-width:800px;
+    margin:20px;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.message{
+    font-size:1.2rem;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+button{
+    background:white;
+    color:#1e3c72;
+    border:none;
+    padding:15px 30px;
+    font-size:1rem;
+    border-radius:50px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#hiddenMessage{
+    margin-top:25px;
+    font-size:1.3rem;
+    display:none;
+}
+
+.star{
+    position:absolute;
+    color:white;
+    animation:float 6s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h1>❤️ Happy Father's Day ❤️</h1>
+
+```
+<div class="message">
+    Dear Dad,<br><br>
+
+    Thank you for every sacrifice you made,
+    every lesson you taught,
+    and every time you stood beside me when I needed you.
+
+    Your strength inspires me,
+    your values guide me,
+    and your love has shaped the person I am today.
+
+    No words can fully express how grateful I am to have you as my father.
+
+    <br><br>
+    Thank you for being my hero.
+</div>
+
+<button onclick="showMessage()">
+    Click for a Special Message ❤️
+</button>
+
+<div id="hiddenMessage">
+    Dad, everything I am today is because of your love,
+    hard work, and guidance.
+    I love you and I'm proud to be your son. ❤️
+</div>
+```
+
+</div>
+
+<script>
+
+function showMessage(){
+    document.getElementById("hiddenMessage").style.display = "block";
+}
+
+function createStar(){
+    const star = document.createElement("div");
+    star.className = "star";
+    star.innerHTML = "⭐";
+    star.style.left = Math.random()*100 + "vw";
+    star.style.fontSize = (15 + Math.random()*20) + "px";
+    document.body.appendChild(star);
+
+    setTimeout(()=>{
+        star.remove();
+    },6000);
+}
+
+setInterval(createStar,300);
+
+</script>
+
+</body>
+</html>
